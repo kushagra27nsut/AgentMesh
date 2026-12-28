@@ -1,0 +1,7 @@
+# Runtime dependencies for Render (mirrors pyproject.toml [project].dependencies).
+# Dev/test dependencies (pytest) are intentionally omitted.
+cryptography==49.0.0
+fastapi==0.169.0
+httpx==0.29.0
+SQLAlchemy==2.1.10
+uvicorn==0.58.0
