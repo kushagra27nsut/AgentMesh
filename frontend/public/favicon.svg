@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="AgentMesh">
+  <rect width="64" height="64" rx="14" fill="#0b1120"/>
+  <g fill="none" stroke="#5eead4" stroke-width="3" stroke-linecap="round">
+    <path d="M32 16 16 44h32L32 16Z"/>
+    <path d="M32 30 16 44M32 30l16 14M32 30V16"/>
+  </g>
+  <g fill="#e7edf8">
+    <circle cx="32" cy="16" r="5"/>
+    <circle cx="16" cy="44" r="5"/>
+    <circle cx="48" cy="44" r="5"/>
+  </g>
+  <circle cx="32" cy="30" r="4" fill="#5eead4"/>
+</svg>

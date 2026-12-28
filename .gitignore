@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local runtime state
+data/
+.env
+demo_output/
+attack_output/
+
+# Frontend
+node_modules/
+dist/
